@@ -97,6 +97,27 @@ repositories:
       - automation
       - devops
       - iac
+  - name: bruzit.com
+    description: "BruzIT web: e-business card."
+    visibility: public
+    template:
+      owner: bruzit
+      repository: template
+    required_checks:
+      - Required (MegaLinter)
+    environments:
+      prod:
+        deployment_branches:
+          - ~DEFAULT_BRANCH
+        variables:
+          CLOUDFLARE_ACCOUNT_ID: bb6cb15aacaccf32101aab14a9cf3bfd
+        secrets:
+          - CLOUDFLARE_API_TOKEN
+      test:
+        variables:
+          CLOUDFLARE_ACCOUNT_ID: bb6cb15aacaccf32101aab14a9cf3bfd
+        secrets:
+          - CLOUDFLARE_API_TOKEN
   - name: cronobot
     description: "Linux task scheduler that wakes the machine by RTC alarm when a task is due, runs it, and powers off when idle."
     visibility: public
