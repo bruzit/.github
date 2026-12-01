@@ -9,11 +9,13 @@ organization:
         - ~DEFAULT_BRANCH
       variables:
         GH_SEM_REL_APP_ID: "3144447"
+        GH_SEM_REL_APP_CLIENT_ID: "Iv23ctxCTAnAZtmes2Gv"
       secrets:
         - GH_SEM_REL_APP_PEM_FILE
     autofix:
       variables:
         GH_AUTOFIX_APP_ID: "5543444"
+        GH_AUTOFIX_APP_CLIENT_ID: "Iv23lirYh0PXNjka6vzL"
       secrets:
         - GH_AUTOFIX_APP_PEM_FILE
   rulesets:
@@ -47,6 +49,7 @@ repositories:
         variables:
           GH_TF_OWNER: "bruzit"
           GH_TF_APP_ID: "3090257"
+          GH_TF_APP_CLIENT_ID: "Iv23liv9m5kESbLAlNfz"
           GH_TF_APP_INSTALLATION_ID: "116364646"
           AWS_TF_BUCKET: "bruzit-terraform-github-prod"
           AWS_ENDPOINT_URL_S3: "https://bb6cb15aacaccf32101aab14a9cf3bfd.eu.r2.cloudflarestorage.com"
@@ -58,6 +61,7 @@ repositories:
         variables:
           GH_TF_OWNER: "bruzit"
           GH_TF_APP_ID: "5184763"
+          GH_TF_APP_CLIENT_ID: "Iv23lidwLvVI96X9NgKQ"
           GH_TF_APP_INSTALLATION_ID: "167782062"
           AWS_TF_BUCKET: "bruzit-terraform-github-prod"
           AWS_ENDPOINT_URL_S3: "https://bb6cb15aacaccf32101aab14a9cf3bfd.eu.r2.cloudflarestorage.com"
@@ -70,6 +74,7 @@ repositories:
           - ~DEFAULT_BRANCH
         variables:
           GH_RENOVATE_APP_ID: "5859731"
+          GH_RENOVATE_APP_CLIENT_ID: "Iv23linkusGxMg9Cys7P"
         secrets:
           - GH_RENOVATE_APP_PEM_FILE
   - name: ansible-collection
@@ -161,6 +166,7 @@ repositories:
         variables:
           GH_TF_OWNER: "bruzit-test"
           GH_TF_APP_ID: "3090257"
+          GH_TF_APP_CLIENT_ID: "Iv23liv9m5kESbLAlNfz"
           GH_TF_APP_INSTALLATION_ID: "118012158"
           AWS_TF_BUCKET: "bruzit-terraform-github-test"
           AWS_ENDPOINT_URL_S3: "https://bb6cb15aacaccf32101aab14a9cf3bfd.eu.r2.cloudflarestorage.com"
@@ -172,6 +178,7 @@ repositories:
         variables:
           GH_TF_OWNER: "bruzit-test"
           GH_TF_APP_ID: "5184763"
+          GH_TF_APP_CLIENT_ID: "Iv23lidwLvVI96X9NgKQ"
           GH_TF_APP_INSTALLATION_ID: "167782115"
           AWS_TF_BUCKET: "bruzit-terraform-github-test"
           AWS_ENDPOINT_URL_S3: "https://bb6cb15aacaccf32101aab14a9cf3bfd.eu.r2.cloudflarestorage.com"
@@ -254,6 +261,7 @@ repositories:
           AWS_ENDPOINT_URL_S3: https://bb6cb15aacaccf32101aab14a9cf3bfd.eu.r2.cloudflarestorage.com
           CLOUDFLARE_ACCOUNT_ID: bb6cb15aacaccf32101aab14a9cf3bfd
           GH_TF_APP_ID: "5894627"
+          GH_TF_APP_CLIENT_ID: "Iv23li18p5pUKFCUCdo9"
           GH_TF_APP_INSTALLATION_ID: "185164748"
         secrets:
           - CLOUDFLARE_API_TOKEN
@@ -266,6 +274,7 @@ repositories:
           AWS_ENDPOINT_URL_S3: https://bb6cb15aacaccf32101aab14a9cf3bfd.eu.r2.cloudflarestorage.com
           CLOUDFLARE_ACCOUNT_ID: bb6cb15aacaccf32101aab14a9cf3bfd
           GH_TF_APP_ID: "5943881"
+          GH_TF_APP_CLIENT_ID: "Iv23liQLLPuqqJCjKgZr"
           GH_TF_APP_INSTALLATION_ID: "186290989"
         secrets:
           - CLOUDFLARE_API_TOKEN
