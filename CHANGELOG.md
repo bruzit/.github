@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.30.0](https://github.com/bruzit/.github/compare/v0.29.0...v0.30.0) (2026-12-01)
+
+### Features
+
+* add bruzit.com repository ([a5d18ea](https://github.com/bruzit/.github/commit/a5d18ea02960db6c8f27de62ac9a649316d9846f))
+
 ## [0.29.0](https://github.com/bruzit/.github/compare/v0.28.0...v0.29.0) (2026-11-26)
 
 ### Features
