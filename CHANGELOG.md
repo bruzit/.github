@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.31.0](https://github.com/bruzit/.github/compare/v0.30.0...v0.31.0) (2026-12-04)
+
+### Features
+
+* drop github app id variables ([3335917](https://github.com/bruzit/.github/commit/33359176cdb3767652c51ea6b7943bc3f07be56d))
+
 ## [0.30.0](https://github.com/bruzit/.github/compare/v0.29.0...v0.30.0) (2026-12-01)
 
 ### Features
