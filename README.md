@@ -51,7 +51,7 @@ TF_MODE=apply direnv exec . terraform -chdir=../github-organization-as-code/terr
 | [`terraform-plan.yaml`](.github/workflows/terraform-plan.yaml)             | Pull request                      | Terraform plan of [`bruzit.yaml`](bruzit.yaml) against the organization (`plan` environment); required check. |
 | [`semantic-release.yaml`](.github/workflows/semantic-release.yaml)         | Push to `main`                    | Version, changelog and GitHub release by semantic-release (`release` environment).                            |
 | [`terraform.yaml`](.github/workflows/terraform.yaml)                       | Push to `main`, manual            | Terraform apply of [`bruzit.yaml`](bruzit.yaml) (`production` environment).                                   |
-| [`megalinter-scheduled.yaml`](.github/workflows/megalinter-scheduled.yaml) | Weekly (Monday 06:00 UTC), manual | Lint the whole codebase with MegaLinter.                                                                      |
+| [`megalinter-scheduled.yaml`](.github/workflows/megalinter-scheduled.yaml) | Weekly (Monday 06:07 UTC), manual | Lint the whole codebase with MegaLinter.                                                                      |
 | [`renovate.yaml`](.github/workflows/renovate.yaml)                         | Hourly, manual                    | Update dependencies in every organization repository with Renovate via app.                                   |
 
 A push to `main` applies [`bruzit.yaml`](bruzit.yaml) to the live BruzIT GitHub Organization (`production` environment).
