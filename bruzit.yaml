@@ -67,6 +67,32 @@ repositories:
           - GH_TF_APP_PEM_FILE
           - AWS_ACCESS_KEY_ID
           - AWS_SECRET_ACCESS_KEY
+      prod:
+        deployment_branches:
+          - ~DEFAULT_BRANCH
+        variables:
+          GH_TF_OWNER: "bruzit"
+          GH_TF_APP_ID: "3090257"
+          GH_TF_APP_CLIENT_ID: "Iv23liv9m5kESbLAlNfz"
+          GH_TF_APP_INSTALLATION_ID: "116364646"
+          AWS_TF_BUCKET: "bruzit-terraform-github-prod"
+          AWS_ENDPOINT_URL_S3: "https://bb6cb15aacaccf32101aab14a9cf3bfd.eu.r2.cloudflarestorage.com"
+        secrets:
+          - GH_TF_APP_PEM_FILE
+          - AWS_ACCESS_KEY_ID
+          - AWS_SECRET_ACCESS_KEY
+      prod-plan:
+        variables:
+          GH_TF_OWNER: "bruzit"
+          GH_TF_APP_ID: "5184763"
+          GH_TF_APP_CLIENT_ID: "Iv23lidwLvVI96X9NgKQ"
+          GH_TF_APP_INSTALLATION_ID: "167782062"
+          AWS_TF_BUCKET: "bruzit-terraform-github-prod"
+          AWS_ENDPOINT_URL_S3: "https://bb6cb15aacaccf32101aab14a9cf3bfd.eu.r2.cloudflarestorage.com"
+        secrets:
+          - GH_TF_APP_PEM_FILE
+          - AWS_ACCESS_KEY_ID
+          - AWS_SECRET_ACCESS_KEY
       renovate:
         deployment_branches:
           - ~DEFAULT_BRANCH
@@ -193,6 +219,18 @@ repositories:
           - AWS_ACCESS_KEY_ID
           - AWS_SECRET_ACCESS_KEY
       plan:
+        variables:
+          GH_TF_OWNER: "bruzit-test"
+          GH_TF_APP_ID: "5184763"
+          GH_TF_APP_CLIENT_ID: "Iv23lidwLvVI96X9NgKQ"
+          GH_TF_APP_INSTALLATION_ID: "167782115"
+          AWS_TF_BUCKET: "bruzit-terraform-github-test"
+          AWS_ENDPOINT_URL_S3: "https://bb6cb15aacaccf32101aab14a9cf3bfd.eu.r2.cloudflarestorage.com"
+        secrets:
+          - GH_TF_APP_PEM_FILE
+          - AWS_ACCESS_KEY_ID
+          - AWS_SECRET_ACCESS_KEY
+      test-plan:
         variables:
           GH_TF_OWNER: "bruzit-test"
           GH_TF_APP_ID: "5184763"
