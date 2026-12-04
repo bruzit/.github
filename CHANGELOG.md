@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.32.0](https://github.com/bruzit/.github/compare/v0.31.0...v0.32.0) (2026-12-04)
+
+### Features
+
+* add tier-named terraform environments ([ab950a3](https://github.com/bruzit/.github/commit/ab950a3361fa36b6ae285d6f391efc2cfd087fce))
+
 ## [0.31.0](https://github.com/bruzit/.github/compare/v0.30.0...v0.31.0) (2026-12-04)
 
 ### Features
