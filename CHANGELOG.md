@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.33.0](https://github.com/bruzit/.github/compare/v0.32.0...v0.33.0) (2026-12-05)
+
+### Features
+
+* drop pre-tier terraform environments ([02f5c2e](https://github.com/bruzit/.github/commit/02f5c2e33fa57e740aa35aa378d195fce06d3030))
+
 ## [0.32.0](https://github.com/bruzit/.github/compare/v0.31.0...v0.32.0) (2026-12-04)
 
 ### Features
