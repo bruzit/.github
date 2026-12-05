@@ -115,6 +115,12 @@ repositories:
           CLOUDFLARE_ACCOUNT_ID: bb6cb15aacaccf32101aab14a9cf3bfd
         secrets:
           - CLOUDFLARE_API_TOKEN
+  - name: claude-plugins-internal
+    description: "Internal Claude Code plugin marketplace."
+    visibility: private
+    template:
+      owner: bruzit
+      repository: template
   - name: cronobot
     description: "Linux task scheduler that wakes the machine by RTC alarm when a task is due, runs it, and powers off when idle."
     visibility: public
