@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.36.1](https://github.com/bruzit/.github/compare/v0.36.0...v0.36.1) (2026-12-06)
+
+### Bug Fixes
+
+* drop environments from claude-plugins-internal ([7d46a5b](https://github.com/bruzit/.github/commit/7d46a5bea39dc23b0f635e1df04d301410e56c53))
+
 ## [0.36.0](https://github.com/bruzit/.github/compare/v0.35.0...v0.36.0) (2026-12-06)
 
 ### Features
