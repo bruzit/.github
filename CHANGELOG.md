@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.34.1](https://github.com/bruzit/.github/compare/v0.34.0...v0.34.1) (2026-12-06)
+
+### Bug Fixes
+
+* create claude-plugins-internal without template and environments ([ed47290](https://github.com/bruzit/.github/commit/ed4729015103b3df84b471994834673ecc8856da))
+
 ## [0.34.0](https://github.com/bruzit/.github/compare/v0.33.0...v0.34.0) (2026-12-06)
 
 ### Features
