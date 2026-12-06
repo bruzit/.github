@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.34.0](https://github.com/bruzit/.github/compare/v0.33.0...v0.34.0) (2026-12-06)
+
+### Features
+
+* add claude-plugins-internal repository ([a1fe620](https://github.com/bruzit/.github/commit/a1fe6206a74f631fc0e6ff738ce97f5d3c42ea73))
+
 ## [0.33.0](https://github.com/bruzit/.github/compare/v0.32.0...v0.33.0) (2026-12-05)
 
 ### Features
