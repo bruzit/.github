@@ -118,9 +118,9 @@ repositories:
   - name: claude-plugins-internal
     description: "Internal Claude Code plugin marketplace."
     visibility: private
-    template:
-      owner: bruzit
-      repository: template
+    environments:
+      autofix: null
+      release: null
   - name: cronobot
     description: "Linux task scheduler that wakes the machine by RTC alarm when a task is due, runs it, and powers off when idle."
     visibility: public
