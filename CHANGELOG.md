@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.35.0](https://github.com/bruzit/.github/compare/v0.34.1...v0.35.0) (2026-12-06)
+
+### Features
+
+* enable environments on claude-plugins-internal ([3565fdd](https://github.com/bruzit/.github/commit/3565fddf85eda0cd2f703a6416a5d8ebfb3d892e))
+
 ## [0.34.1](https://github.com/bruzit/.github/compare/v0.34.0...v0.34.1) (2026-12-06)
 
 ### Bug Fixes
