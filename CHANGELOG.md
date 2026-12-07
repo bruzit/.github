@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.37.0](https://github.com/bruzit/.github/compare/v0.36.1...v0.37.0) (2026-12-07)
+
+### Features
+
+* pin github actions by digest with renovate ([29972d0](https://github.com/bruzit/.github/commit/29972d0c13d95caf0d3a03d1b0d41a00a47213c4))
+* refresh lock files weekly with renovate ([5987846](https://github.com/bruzit/.github/commit/59878463a590ba0ee6afd8896138b4905b8dc5df))
+
 ## [0.36.1](https://github.com/bruzit/.github/compare/v0.36.0...v0.36.1) (2026-12-06)
 
 ### Bug Fixes
