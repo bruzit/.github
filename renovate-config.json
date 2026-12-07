@@ -1,6 +1,10 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended", ":semanticCommits"],
+  "extends": [
+    "config:recommended",
+    ":semanticCommits",
+    ":maintainLockFilesWeekly"
+  ],
   "minimumReleaseAge": "7 days",
   "assignees": ["bruzina"],
   "gitIgnoredAuthors": ["350351220+bruzit-autofix[bot]@users.noreply.github.com"]
