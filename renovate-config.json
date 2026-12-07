@@ -3,9 +3,16 @@
   "extends": [
     "config:recommended",
     ":semanticCommits",
-    ":maintainLockFilesWeekly"
+    ":maintainLockFilesWeekly",
+    "helpers:pinGitHubActionDigests"
   ],
   "minimumReleaseAge": "7 days",
   "assignees": ["bruzina"],
-  "gitIgnoredAuthors": ["350351220+bruzit-autofix[bot]@users.noreply.github.com"]
+  "gitIgnoredAuthors": ["350351220+bruzit-autofix[bot]@users.noreply.github.com"],
+  "packageRules": [
+    {
+      "matchPackageNames": ["bruzit/**"],
+      "pinDigests": false
+    }
+  ]
 }
