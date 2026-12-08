@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.37.1](https://github.com/bruzit/.github/compare/v0.37.0...v0.37.1) (2026-12-08)
+
+### Bug Fixes
+
+* **renovate:** exempt pindigest from minimum release age ([b8ecb66](https://github.com/bruzit/.github/commit/b8ecb668732579c4d72ee9f4b6da7bd2f242b5c4))
+
 ## [0.37.0](https://github.com/bruzit/.github/compare/v0.36.1...v0.37.0) (2026-12-07)
 
 ### Features
