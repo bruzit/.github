@@ -13,6 +13,10 @@
     {
       "matchPackageNames": ["bruzit/**"],
       "pinDigests": false
+    },
+    {
+      "matchUpdateTypes": ["pinDigest"],
+      "minimumReleaseAge": null
     }
   ]
 }
