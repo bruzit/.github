@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.38.0](https://github.com/bruzit/.github/compare/v0.37.1...v0.38.0) (2026-12-13)
+
+### Features
+
+* **infra:** require ansible check ([2e2e574](https://github.com/bruzit/.github/commit/2e2e574663c85443c2312edf4061ec1e3992632f))
+
 ## [0.37.1](https://github.com/bruzit/.github/compare/v0.37.0...v0.37.1) (2026-12-08)
 
 ### Bug Fixes
