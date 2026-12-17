@@ -9,6 +9,8 @@
 
 BruzIT organization profile and the declarative YAML definition of its repositories, reconciled into GitHub by GitHub Organization as Code.
 
+Maturity: `v0`, best-effort support.
+
 ## Features
 
 - **[BruzIT GitHub Organization](https://github.com/bruzit) management** - Defined as code in [`bruzit.yaml`](bruzit.yaml), provisioned with [BruzIT GitHub Organization as Code](https://github.com/bruzit/github-organization-as-code).
