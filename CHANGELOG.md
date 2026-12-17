@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.39.0](https://github.com/bruzit/.github/compare/v0.38.0...v0.39.0) (2026-12-17)
+
+### Features
+
+* **cronobot:** require go check ([8f08ca6](https://github.com/bruzit/.github/commit/8f08ca6aaa4c582908c30af0ee5ff13a97d61b5a))
+
 ## [0.38.0](https://github.com/bruzit/.github/compare/v0.37.1...v0.38.0) (2026-12-13)
 
 ### Features
