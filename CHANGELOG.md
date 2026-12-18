@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.40.0](https://github.com/bruzit/.github/compare/v0.39.0...v0.40.0) (2026-12-18)
+
+### Features
+
+* **renovate:** schedule updates weekly and group non-major updates ([d127517](https://github.com/bruzit/.github/commit/d1275171ef62bfd7839e85b97bee06b7d99f20b7))
+
 ## [0.39.0](https://github.com/bruzit/.github/compare/v0.38.0...v0.39.0) (2026-12-17)
 
 ### Features
