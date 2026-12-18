@@ -4,7 +4,9 @@
     "config:recommended",
     ":semanticCommits",
     ":maintainLockFilesWeekly",
-    "helpers:pinGitHubActionDigests"
+    "helpers:pinGitHubActionDigests",
+    "schedule:weekly",
+    "group:allNonMajor"
   ],
   "minimumReleaseAge": "7 days",
   "assignees": ["bruzina"],
