@@ -4,6 +4,7 @@
     "config:recommended",
     ":semanticCommits",
     ":maintainLockFilesWeekly",
+    ":enablePreCommit",
     "helpers:pinGitHubActionDigests",
     "schedule:weekly",
     "group:allNonMajor"
