@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.41.0](https://github.com/bruzit/.github/compare/v0.40.0...v0.41.0) (2026-12-28)
+
+### Features
+
+* enable renovate pre-commit manager ([f11758c](https://github.com/bruzit/.github/commit/f11758cb29114b47a0cf4de050e6c399c5ec94c6))
+
 ## [0.40.0](https://github.com/bruzit/.github/compare/v0.39.0...v0.40.0) (2026-12-18)
 
 ### Features
