@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.42.0](https://github.com/bruzit/.github/compare/v0.41.0...v0.42.0) (2026-12-28)
+
+### Features
+
+* automerge patch updates ([69ca60f](https://github.com/bruzit/.github/commit/69ca60fdadec7aec3fc68aa4c5ad49f278935bf5))
+
 ## [0.41.0](https://github.com/bruzit/.github/compare/v0.40.0...v0.41.0) (2026-12-28)
 
 ### Features
