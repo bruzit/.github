@@ -122,6 +122,7 @@ repositories:
       owner: bruzit
       repository: template
     required_checks:
+      - Required (BATS)
       - Required (MegaLinter)
     topics:
       - claude
