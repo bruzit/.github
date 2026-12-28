@@ -10,6 +10,8 @@
     "group:allNonMajor"
   ],
   "minimumReleaseAge": "7 days",
+  "separateMinorPatch": true,
+  "platformAutomerge": false,
   "assignees": ["bruzina"],
   "gitIgnoredAuthors": ["350351220+bruzit-autofix[bot]@users.noreply.github.com"],
   "packageRules": [
@@ -20,6 +22,10 @@
     {
       "matchUpdateTypes": ["pinDigest"],
       "minimumReleaseAge": null
+    },
+    {
+      "matchUpdateTypes": ["patch"],
+      "automerge": true
     }
   ]
 }
