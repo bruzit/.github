@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.43.0](https://github.com/bruzit/.github/compare/v0.42.0...v0.43.0) (2026-12-28)
+
+### Features
+
+* **claude-plugins:** require bats check ([dc6793d](https://github.com/bruzit/.github/commit/dc6793d3e95af94f7c16c12a26b37d9890cc4b82))
+
 ## [0.42.0](https://github.com/bruzit/.github/compare/v0.41.0...v0.42.0) (2026-12-28)
 
 ### Features
