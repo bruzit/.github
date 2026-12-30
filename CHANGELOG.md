@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.44.0](https://github.com/bruzit/.github/compare/v0.43.0...v0.44.0) (2026-12-30)
+
+### Features
+
+* schedule patch updates daily ([9b794eb](https://github.com/bruzit/.github/commit/9b794ebda943933d2bfe3d15ab145674b86291ba))
+
 ## [0.43.0](https://github.com/bruzit/.github/compare/v0.42.0...v0.43.0) (2026-12-28)
 
 ### Features
