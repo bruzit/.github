@@ -115,8 +115,14 @@ repositories:
           CLOUDFLARE_ACCOUNT_ID: bb6cb15aacaccf32101aab14a9cf3bfd
         secrets:
           - CLOUDFLARE_API_TOKEN
-  - name: claude-plugins
-    description: "Claude Code plugin marketplace: skills and agents for household and small-business tasks such as price estimates and procurement."
+  - name: claude-plugins-internal
+    description: "Internal Claude Code plugin marketplace."
+    visibility: private
+    environments:
+      autofix: null
+      release: null
+  - name: claude-tools
+    description: "Claude Code tools: a plugin marketplace with skills for household and small-business tasks, and countersign, which runs an agent's plan after your approval."
     visibility: public
     template:
       owner: bruzit
@@ -131,12 +137,6 @@ repositories:
       - claude-skills
       - agent-skills
       - plugin-marketplace
-  - name: claude-plugins-internal
-    description: "Internal Claude Code plugin marketplace."
-    visibility: private
-    environments:
-      autofix: null
-      release: null
   - name: cronobot
     description: "Linux task scheduler that wakes the machine by RTC alarm when a task is due, runs it, and powers off when idle."
     visibility: public
