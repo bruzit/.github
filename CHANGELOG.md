@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.45.0](https://github.com/bruzit/.github/compare/v0.44.0...v0.45.0) (2026-12-30)
+
+### Features
+
+* **claude-tools:** rename from claude-plugins ([8e1dd21](https://github.com/bruzit/.github/commit/8e1dd2125c7d305356cf1398e0497eaf285cecda))
+
 ## [0.44.0](https://github.com/bruzit/.github/compare/v0.43.0...v0.44.0) (2026-12-30)
 
 ### Features
