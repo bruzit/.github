@@ -25,6 +25,7 @@
     },
     {
       "matchUpdateTypes": ["patch"],
+      "schedule": ["* 0-3 * * *"],
       "automerge": true
     }
   ]
