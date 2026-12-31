@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.46.0](https://github.com/bruzit/.github/compare/v0.45.0...v0.46.0) (2026-12-31)
+
+### Features
+
+* protect major tags of all repositories ([2a3b1a6](https://github.com/bruzit/.github/commit/2a3b1a6fb602ded9baad88daf13ad96bad880e96))
+
 ## [0.45.0](https://github.com/bruzit/.github/compare/v0.44.0...v0.45.0) (2026-12-30)
 
 ### Features
